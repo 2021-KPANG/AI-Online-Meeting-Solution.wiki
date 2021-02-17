@@ -1,3 +1,4 @@
+- 작성자 : 안희승, 장지연
 # AI Online Meeting Solution (Summary)
 
 ## ~1월 마지막 주
